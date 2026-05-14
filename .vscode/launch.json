@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-ComicsApplication<comics>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.lorys.comics.ComicsApplication",
+            "projectName": "comics",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

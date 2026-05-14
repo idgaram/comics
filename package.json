@@ -1,0 +1,7 @@
+{
+    "scripts": {
+            "dev:backend": "cd comics-back && mvnw spring-boot:run",
+            "dev:frontend": "cd comics-front && npm run dev",
+            "dev": "npx concurrently -n \"BACKEND,FRONTEND\" -c \"yellow,green\" \"cd comics-back && mvnw spring-boot:run\" \"cd comics-front && npm run dev\""
+    }
+}
